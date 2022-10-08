@@ -22,7 +22,7 @@ kingshard.exe -config=unshard.yaml
 
 GO程序注册为WINDOWS服务
 
-nssm下载地址：http://nssm.cc/
+nssm下载地址：[http://nssm.cc/](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 
 把nssm.exe放到：C:\Windows\System32
 
